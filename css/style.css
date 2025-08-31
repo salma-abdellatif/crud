@@ -1,0 +1,31 @@
+body{
+    height: 100vh;
+    background-color: #F7ECDE;
+}
+.maintit h2{
+    font-family: Pacifico;
+    font-size: 50px;
+}
+.formlist label{
+box-shadow: #D1512D !important;
+}
+#bookmark{
+    color:rgba(green, rgb(68, 128, 0), rgb(145, 255, 0), alpha) ;
+    font-size: 25px;
+    text-align: center;
+}
+
+.submit button {
+    background-color: #D1512D;
+    border-color: #D1512D;
+    font-size: 16px;
+}
+
+#visit{
+    background-color: #8A9E23;
+    color: white;
+}
+#Delete{
+    background-color:#D30820 ;
+    color: white;
+}
